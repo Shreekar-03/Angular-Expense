@@ -1,1 +1,62 @@
-/* You can add global styles to this file, and also import other style files */
+/* Minimal layout for Expense Tracker (no colors) */
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+}
+main.app {
+  max-width: 800px;
+  margin: 1rem auto;
+  padding: 1rem;
+}
+header h1 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+}
+.controls {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.add-expense,
+form.add-expense {
+  display: flex;
+  gap: 0.5rem;
+  flex-direction: column;
+  width: 100%;
+  max-width: 360px;
+}
+.add-expense label {
+  font-size: 0.9rem;
+}
+.add-expense input {
+  padding: 0.4rem;
+}
+.add-expense button {
+  padding: 0.4rem 0.6rem;
+}
+.summary {
+  border: 1px solid #ccc;
+  padding: 0.5rem 1rem;
+  min-width: 160px;
+}
+.list {
+  margin-top: 1rem;
+}
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding: 0.5rem 0;
+}
+.item .left {
+  display: flex;
+  flex-direction: column;
+}
+.item .right {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.item button {
+  padding: 0.25rem 0.4rem;
+}
