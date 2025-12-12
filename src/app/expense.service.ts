@@ -7,18 +7,6 @@ export class ExpenseService {
   private _expenses = new BehaviorSubject<Expense[]>([]);
   readonly expenses$ = this._expenses.asObservable();
 
-  constructor() {
-    // Seed with a small example (optional)
-    this._expenses.next([
-      {
-        id: this._id(),
-        title: 'Coffee',
-        amount: 3.5,
-        date: new Date().toISOString(),
-      },
-    ]);
-  }
-
   private _id() {
     return Math.random().toString(36).slice(2, 9);
   }

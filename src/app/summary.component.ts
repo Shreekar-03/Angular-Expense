@@ -17,7 +17,6 @@ export class SummaryComponent {
   total = 0;
 
   constructor(private svc: ExpenseService) {
-    // reactively update when expenses change
     this.svc.expenses$.subscribe(() => (this.total = this.svc.getTotal()));
     this.total = this.svc.getTotal();
   }
